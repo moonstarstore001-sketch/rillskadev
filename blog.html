@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog · Rillzy Dex</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="theme-toggle" class="theme-toggle" aria-label="Ganti tema">🌙</button>
+  <div class="container">
+    <header>
+      <div class="logo">RILLZY DEX</div>
+      <div class="sub-logo">MOONSTAR STORE · Studio Digital & Creative Tools</div>
+      <h1>Blog Studio</h1>
+      <p class="deskripsi-hero">Catatan singkat seputar web, desain, dan hal-hal kecil yang bikin proyek digital terasa lebih hidup.</p>
+      <div class="btn-group">
+        <a href="index.html" class="btn-sekunder">Beranda</a>
+        <a href="layanan.html" class="btn-sekunder">Layanan</a>
+        <a href="proyek.html" class="btn-sekunder">Proyek</a>
+        <a href="galeri.html" class="btn-sekunder">Galeri</a>
+        <a href="harga.html" class="btn-sekunder">Harga</a>
+        <a href="faq.html" class="btn-sekunder">FAQ</a>
+        <a href="tentang.html" class="btn-sekunder">Tentang</a>
+        <a href="kontak.html" class="btn-utama">Kontak</a>
+      </div>
+    </header>
+
+    <div class="terminal-bar">
+      $ blog list → 2 artikel
+    </div>
+
+    <section>
+      <p class="section-label">Artikel</p>
+      <h2 class="section-title">Tulisan terbaru</h2>
+
+      <div class="blog-search-wrap">
+        <input
+          type="text"
+          id="blog-search"
+          class="blog-search"
+          placeholder="Cari artikel... (mis. ringan, glassmorphism)"
+        >
+      </div>
+
+      <div class="proyek-grid" id="blog-list">
+        <a href="blog-1.html" class="proyek-card" data-judul="Kenapa Website Ringan Itu Penting" data-tag="desain performa web">
+          <div class="proyek-preview">📝</div>
+          <div class="proyek-info">
+            <div class="proyek-judul">Kenapa Website Ringan Itu Penting</div>
+            <div class="proyek-meta">Desain · 4 menit baca</div>
+          </div>
+        </a>
+        <a href="blog-2.html" class="proyek-card" data-judul="Glassmorphism untuk Pemula" data-tag="ui desain css">
+          <div class="proyek-preview">🎨</div>
+          <div class="proyek-info">
+            <div class="proyek-judul">Glassmorphism untuk Pemula</div>
+            <div class="proyek-meta">UI · 5 menit baca</div>
+          </div>
+        </a>
+      </div>
+
+      <p id="blog-empty" class="komentar-kosong" hidden>Tidak ada artikel yang cocok dengan pencarian.</p>
+    </section>
+
+    <footer>
+      <p>Rillzy Dex · Moonstar Studio — moonstarstore001@gmail.com</p>
+    </footer>
+  </div>
+
+  <div class="wa-popup" id="wa-popup" hidden>
+    <div class="wa-popup-inner">
+      <button class="wa-popup-close" aria-label="Tutup">×</button>
+      <div class="wa-popup-icon">💬</div>
+      <h3>Join Saluran WhatsApp Kami</h3>
+      <p>Dapatkan update proyek, template gratis, dan info menarik lainnya langsung dari Rillzy Dex.</p>
+      <a href="https://whatsapp.com/channel/0029Vb7Pa6EHFxP9RTxORh2D"
+         target="_blank"
+         rel="noopener"
+         class="btn-utama wa-popup-btn">
+        📢 Join Channel
+      </a>
+      <button class="wa-popup-skip" type="button">Nanti aja</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

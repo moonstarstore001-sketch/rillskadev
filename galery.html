@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri · Rillzy Dex</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="theme-toggle" class="theme-toggle" aria-label="Ganti tema">🌙</button>
+  <div class="container">
+    <header>
+      <div class="logo">RILLZY DEX</div>
+      <div class="sub-logo">MOONSTAR STORE · Studio Digital & Creative Tools</div>
+      <h1>Galeri Portofolio</h1>
+      <p class="deskripsi-hero">Kumpulan karya visual dan tampilan proyek yang pernah dikerjakan.</p>
+      <div class="btn-group">
+        <a href="index.html" class="btn-sekunder">Beranda</a>
+        <a href="layanan.html" class="btn-sekunder">Layanan</a>
+        <a href="proyek.html" class="btn-sekunder">Proyek</a>
+        <a href="harga.html" class="btn-sekunder">Harga</a>
+        <a href="faq.html" class="btn-sekunder">FAQ</a>
+        <a href="blog.html" class="btn-sekunder">Blog</a>
+        <a href="tentang.html" class="btn-sekunder">Tentang</a>
+        <a href="kontak.html" class="btn-utama">Kontak</a>
+      </div>
+    </header>
+
+    <div class="terminal-bar">
+      $ gallery --open → 8 karya
+    </div>
+
+    <section>
+      <p class="section-label">Galeri</p>
+      <h2 class="section-title">Klik untuk memperbesar</h2>
+
+      <div class="galeri-grid">
+        <div class="galeri-item" data-judul="Landing Page Komunitas" data-desc="Hero section dengan fokus acara.">
+          <div class="galeri-thumb" style="background: linear-gradient(135deg, #ff4ecb33, #4ef0ff33);">🌐</div>
+          <div class="galeri-caption">Landing Page</div>
+        </div>
+        <div class="galeri-item" data-judul="Link Bio Creator" data-desc="Satu kolom, ringan, cepat.">
+          <div class="galeri-thumb" style="background: linear-gradient(135deg, #8b5cf633, #4ef0ff33);">📱</div>
+          <div class="galeri-caption">Link Bio</div>
+        </div>
+        <div class="galeri-item" data-judul="Digital Downloader" data-desc="Alat web sederhana untuk unduh file.">
+          <div class="galeri-thumb" style="background: linear-gradient(135deg, #4ef0ff33, #ff4ecb33);">⚙️</div>
+          <div class="galeri-caption">Digital Tool</div>
+        </div>
+        <div class="galeri-item" data-judul="UI Template Pack" data-desc="Komponen antarmuka glassmorphism.">
+          <div class="galeri-thumb" style="background: linear-gradient(135deg, #ff4ecb33, #8b5cf633);">🎨</div>
+          <div class="galeri-caption">UI Pack</div>
+        </div>
+        <div class="galeri-item" data-judul="Dashboard Komunitas" data-desc="Statistik dan jadwal acara.">
+          <div class="galeri-thumb" style="background: linear-gradient(135deg, #4ef0ff33, #8b5cf633);">📊</div>
+          <div class="galeri-caption">Dashboard</div>
+        </div>
+        <div class="galeri-item" data-judul="Form Pendaftaran" data-desc="Desain form yang bersih dan mudah diisi.">
+          <div class="galeri-thumb" style="background: linear-gradient(135deg, #ff4ecb33, #4ef0ff33);">📝</div>
+          <div class="galeri-caption">Form UI</div>
+        </div>
+        <div class="galeri-item" data-judul="Halaman Harga" data-desc="Tiga paket dengan highlight populer.">
+          <div class="galeri-thumb" style="background: linear-gradient(135deg, #8b5cf633, #ff4ecb33);">💰</div>
+          <div class="galeri-caption">Pricing</div>
+        </div>
+        <div class="galeri-item" data-judul="Halaman Blog" data-desc="Daftar artikel dengan kartu sederhana.">
+          <div class="galeri-thumb" style="background: linear-gradient(135deg, #4ef0ff33, #ff4ecb33);">📰</div>
+          <div class="galeri-caption">Blog UI</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <div class="lightbox-inner">
+        <button class="lightbox-close" aria-label="Tutup">×</button>
+        <div class="lightbox-icon" id="lightbox-icon">🌐</div>
+        <h3 id="lightbox-judul">Judul</h3>
+        <p id="lightbox-desc">Deskripsi</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>Rillzy Dex · Moonstar Studio — moonstarstore001@gmail.com</p>
+    </footer>
+  </div>
+
+  <div class="wa-popup" id="wa-popup" hidden>
+    <div class="wa-popup-inner">
+      <button class="wa-popup-close" aria-label="Tutup">×</button>
+      <div class="wa-popup-icon">💬</div>
+      <h3>Join Saluran WhatsApp Kami</h3>
+      <p>Dapatkan update proyek, template gratis, dan info menarik lainnya langsung dari Rillzy Dex.</p>
+      <a href="https://whatsapp.com/channel/0029Vb7Pa6EHFxP9RTxORh2D"
+         target="_blank"
+         rel="noopener"
+         class="btn-utama wa-popup-btn">
+        📢 Join Channel
+      </a>
+      <button class="wa-popup-skip" type="button">Nanti aja</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glassmorphism untuk Pemula · Rillzy Dex</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="theme-toggle" class="theme-toggle" aria-label="Ganti tema">🌙</button>
+  <div class="container">
+    <header>
+      <div class="logo">RILLZY DEX</div>
+      <div class="sub-logo">MOONSTAR STORE · Studio Digital & Creative Tools</div>
+      <h1>Glassmorphism untuk Pemula</h1>
+      <p class="deskripsi-hero">UI · 5 menit baca</p>
+      <div class="btn-group">
+        <a href="blog.html" class="btn-sekunder">← Semua Artikel</a>
+        <a href="kontak.html" class="btn-utama">Diskusi</a>
+      </div>
+    </header>
+
+    <section>
+      <div class="faq-item" style="cursor:default;">
+        <p style="color: var(--teks); font-size: 0.95rem; line-height: 1.9;">
+          Glassmorphism adalah gaya desain yang mengandalkan efek kaca buram dengan
+          transparansi. Ciri khasnya: latar belakang blur, border halus, dan warna lembut
+          yang saling bertumpuk.
+        </p>
+        <br>
+        <p style="color: var(--abu-terang); font-size: 0.92rem; line-height: 1.9;">
+          Untuk mulai, kamu cukup pakai properti <code>backdrop-filter: blur()</code> di CSS
+          dan tambahkan <code>background: rgba(255,255,255,0.08)</code> supaya elemen terlihat
+          tembus pandang. Kuncinya: jangan berlebihan. Efek kaca paling enak dilihat kalau
+          dipakai di elemen-elemen penting saja, seperti kartu, tombol, atau navbar.
+        </p>
+      </div>
+    </section>
+
+    <section class="komentar-section" data-artikel="blog-2">
+      <p class="section-label">Diskusi</p>
+      <h2 class="section-title">Komentar</h2>
+
+      <form class="komentar-form">
+        <input type="text" class="komentar-nama" placeholder="Nama kamu" required>
+        <textarea class="komentar-isi" placeholder="Tulis komentar..." rows="3" required></textarea>
+        <button type="submit" class="btn-utama" style="border:none;cursor:pointer;">Kirim Komentar</button>
+      </form>
+
+      <div class="komentar-list"></div>
+    </section>
+
+    <footer>
+      <p>Rillzy Dex · Moonstar Studio — moonstarstore001@gmail.com</p>
+    </footer>
+  </div>
+
+  <div class="wa-popup" id="wa-popup" hidden>
+    <div class="wa-popup-inner">
+      <button class="wa-popup-close" aria-label="Tutup">×</button>
+      <div class="wa-popup-icon">💬</div>
+      <h3>Join Saluran WhatsApp Kami</h3>
+      <p>Dapatkan update proyek, template gratis, dan info menarik lainnya langsung dari Rillzy Dex.</p>
+      <a href="https://whatsapp.com/channel/0029Vb7Pa6EHFxP9RTxORh2D"
+         target="_blank"
+         rel="noopener"
+         class="btn-utama wa-popup-btn">
+        📢 Join Channel
+      </a>
+      <button class="wa-popup-skip" type="button">Nanti aja</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

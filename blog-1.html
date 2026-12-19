@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kenapa Website Ringan Itu Penting · Rillzy Dex</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="theme-toggle" class="theme-toggle" aria-label="Ganti tema">🌙</button>
+  <div class="container">
+    <header>
+      <div class="logo">RILLZY DEX</div>
+      <div class="sub-logo">MOONSTAR STORE · Studio Digital & Creative Tools</div>
+      <h1>Kenapa Website Ringan Itu Penting</h1>
+      <p class="deskripsi-hero">Desain · 4 menit baca</p>
+      <div class="btn-group">
+        <a href="blog.html" class="btn-sekunder">← Semua Artikel</a>
+        <a href="kontak.html" class="btn-utama">Diskusi</a>
+      </div>
+    </header>
+
+    <section>
+      <div class="faq-item" style="cursor:default;">
+        <p style="color: var(--teks); font-size: 0.95rem; line-height: 1.9;">
+          Website yang ringan bukan cuma soal kecepatan. Ia juga soal kenyamanan pengguna
+          dan efisiensi biaya hosting. Pengguna yang membuka situs lewat ponsel dengan
+          koneksi lambat akan langsung pergi kalau halaman butuh lebih dari beberapa detik
+          untuk dimuat.
+        </p>
+        <br>
+        <p style="color: var(--abu-terang); font-size: 0.92rem; line-height: 1.9;">
+          Cara paling sederhana untuk membuat situs ringan adalah: hindari framework besar
+          kalau memang tidak perlu, kompres gambar, dan tulis kode yang benar-benar dipakai
+          saja. Di Rillzy Dex, banyak proyek kami justru dibangun dengan HTML + CSS + JS
+          murni karena alasan ini.
+        </p>
+      </div>
+    </section>
+
+    <section class="komentar-section" data-artikel="blog-1">
+      <p class="section-label">Diskusi</p>
+      <h2 class="section-title">Komentar</h2>
+
+      <form class="komentar-form">
+        <input type="text" class="komentar-nama" placeholder="Nama kamu" required>
+        <textarea class="komentar-isi" placeholder="Tulis komentar..." rows="3" required></textarea>
+        <button type="submit" class="btn-utama" style="border:none;cursor:pointer;">Kirim Komentar</button>
+      </form>
+
+      <div class="komentar-list"></div>
+    </section>
+
+    <footer>
+      <p>Rillzy Dex · Moonstar Studio — moonstarstore001@gmail.com</p>
+    </footer>
+  </div>
+
+  <div class="wa-popup" id="wa-popup" hidden>
+    <div class="wa-popup-inner">
+      <button class="wa-popup-close" aria-label="Tutup">×</button>
+      <div class="wa-popup-icon">💬</div>
+      <h3>Join Saluran WhatsApp Kami</h3>
+      <p>Dapatkan update proyek, template gratis, dan info menarik lainnya langsung dari Rillzy Dex.</p>
+      <a href="https://whatsapp.com/channel/0029Vb7Pa6EHFxP9RTxORh2D"
+         target="_blank"
+         rel="noopener"
+         class="btn-utama wa-popup-btn">
+        📢 Join Channel
+      </a>
+      <button class="wa-popup-skip" type="button">Nanti aja</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
